@@ -1,0 +1,14 @@
+{
+  "name": "ntpc-dadri-vendor-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NTPC Dadri vendor portal: website and Android app",
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.1.2"
+  }
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b5cab">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://*.supabase.co; base-uri 'self'; form-action 'self'; frame-ancestors 'none'">
+<title>NTPC Dadri - Vendor Portal</title>
+<script>try{if(localStorage.getItem("VP_THEME")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
+<link rel="stylesheet" href="portal.css">
+</head>
+<body>
+<header class="bar">
+  <div class="brand"><img src="assets/ntpc-logo-t.png" alt="NTPC"><img src="assets/dadri-logo-t.png" alt="NTPC Dadri"><span class="brand-t">Vendor Portal</span></div>
+  <div class="bar-r"><span id="who" class="who"></span><button id="theme" class="theme" type="button" aria-label="Switch between dark and light theme"><i></i></button><button id="chpw" class="btn ghost" type="button" hidden>Change password</button><button id="logout" class="btn ghost" type="button" hidden>Sign out</button></div>
+</header>
+
+<main>
+  <section id="login" class="login" style="background-image:linear-gradient(100deg,rgba(5,10,20,.85),rgba(5,10,20,.5)),url(assets/bg3.jpg)">
+    <form id="login-form" class="card login-card" autocomplete="on">
+      <h1>Sign in</h1>
+      <div id="login-err" class="err" hidden></div>
+      <label>PO number<input id="email" type="text" autocomplete="username" required></label>
+      <label>Password<input id="password" type="password" autocomplete="current-password" required></label>
+      <button class="btn" type="submit" id="login-btn">Sign in</button>
+    </form>
+  </section>
+
+  <section id="app" hidden>
+    <div class="tiles" id="tiles"></div>
+    <div class="card">
+      <div class="filters">
+        <label>From<input type="date" id="f-from"></label>
+        <label>To<input type="date" id="f-to"></label>
+        <label class="grow">Search<input type="search" id="f-q" placeholder="Vehicle, challan or truck no"></label>
+        <button class="btn" id="dl" type="button">Download CSV</button>
+        <button class="btn ghost" id="pr" type="button">Print</button>
+      </div>
+      <div class="tw"><table>
+        <thead><tr><th>Date</th><th>Truck</th><th>Vehicle</th><th>Challan</th><th class="n">Gross (kg)</th><th class="n">Tare (kg)</th><th class="n">Net (kg)</th><th>Status</th><th class="n">Moisture %</th><th class="n">Fineness</th><th class="n">GCV</th><th>Result</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table></div>
+      <div id="foot" class="foot"></div>
+    </div>
+  </section>
+</main>
+<script src="config.js"></script>
+<script src="portal.js"></script>
+<script src="pwa.js"></script>
+</body>
+</html>
