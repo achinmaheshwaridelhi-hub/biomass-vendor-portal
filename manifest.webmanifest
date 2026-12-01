@@ -2,7 +2,7 @@
   "name": "NTPC Dadri Vendor Portal",
   "short_name": "Vendor Portal",
   "description": "Biomass vendors: see your trucks, test results and GCV.",
-  "id": "./",
+  "id": "/biomass-vendor-portal/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

@@ -1,5 +1,5 @@
 /* Vendor portal: keeps the page itself available offline. Data (Supabase) is never cached. */
-const CACHE = 'vendor-portal-v1';
+const CACHE = 'vendor-portal-v2';
 const SHELL = ['./', 'index.html', 'portal.js', 'portal.css', 'config.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png',
   'assets/ntpc-logo-t.png', 'assets/dadri-logo-t.png', 'assets/bg3.jpg'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
